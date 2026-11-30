@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cloud.autowp/autowp",
+  "title": "AutoWP",
+  "description": "Automate WordPress: AI posts, scheduled automations, hosted sites, domains, API & MCP market.",
+  "version": "1.0.0",
+  "websiteUrl": "https://autowp.cloud",
+  "icons": [
+    {"src": "https://autowp.cloud/logo512.png", "mimeType": "image/png", "sizes": ["512x512"]}
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.autowp.cloud/mcp/autowp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. OAuth sign-in works without it; or send \"Bearer awp_…\" with a personal token from AutoWP › Settings › API and MCP.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
