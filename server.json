@@ -5,8 +5,18 @@
   "description": "Automate WordPress: AI posts, scheduled automations, hosted sites, domains, API & MCP market.",
   "version": "1.0.0",
   "websiteUrl": "https://autowp.cloud",
+  "repository": {
+    "url": "https://github.com/berkbirkan/autowp-mcp",
+    "source": "github"
+  },
   "icons": [
-    {"src": "https://autowp.cloud/logo512.png", "mimeType": "image/png", "sizes": ["512x512"]}
+    {
+      "src": "https://autowp.cloud/logo512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ],
   "remotes": [
     {
